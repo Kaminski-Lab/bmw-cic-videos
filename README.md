@@ -30,6 +30,15 @@ in Issues.
 
 To update, do the same with a newer zip.
 
+## Uninstall
+1. Download `Videos-<version>-uninstall-usb.zip` from [Releases](../../releases).
+2. Extract everything to the root of an empty FAT32 USB stick (not your install stick).
+3. With the iDrive running, plug it into the glovebox USB. A screen shows the steps, then the
+   iDrive restarts (about a minute). Leave the stick in until it restarts.
+
+It removes only Videos. Everything else on the iDrive, including the community CarPlay, stays
+as it is. The report is `AAUNINSTALL.TXT` on the stick.
+
 ## Your videos
 The iDrive's video chip only plays one format: H.264 (Main, no B-frames) up to 720×480 with
 AAC stereo sound, in an MP4. Most videos need converting first, and the converter does it for you
