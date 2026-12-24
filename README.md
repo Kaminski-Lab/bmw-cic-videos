@@ -19,7 +19,7 @@ By Kaminski. Built on [AAPlugin](https://github.com/josemalm32/bmw-cic-androidau
 **2011 X5 (E70 LCI), iDrive software HmiMain B1107-501-1121A.** It should work on other CIC HIGH
 cars, but none has been tested yet. The installer checks your iDrive's video chip software and
 won't change a version it doesn't know. The steering-wheel buttons only work on iDrive versions
-the plugin knows (E60/E70 LCI, E9x, E9x LCI C16A, F10, F30). Reports from other cars are welcome
+the plugin knows. Reports from other cars are welcome
 in Issues.
 
 ## Install
